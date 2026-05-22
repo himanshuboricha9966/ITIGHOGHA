@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITI Ghogha Admission 2026</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tailwind Config for Theme Customization -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            navy: '#1e3a8a',
+                            orange: '#ea580c',
+                            blueLight: '#eff6ff',
+                            gold: '#d97706'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Fira Sans / Hind Vadodara for Gujarati -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Hind Vadodara', sans-serif;
+            background-color: #f3f4f6;
+        }
+        @media print {
+            body {
+                background: white;
+                color: black;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .print-page {
+                box-shadow: none !important;
+                margin: 0 !important;
+                padding: 10px !important;
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+            .grid {
+                display: grid !important;
+            }
+            .print-cols-2 {
+                grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+            }
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased min-h-screen flex flex-col justify-between">
+
+    <!-- Top Info Bar (Non-Printable) -->
+    <div class="no-print bg-brand-navy text-white text-sm py-2 px-4 flex flex-col md:flex-row justify-between items-center gap-2">
+        <div class="flex items-center gap-4">
+            <span><i class="fa-solid fa-phone mr-1 text-brand-orange"></i> (0278) 2882410</span>
+            <span class="hidden md:inline">|</span>
+            <span><i class="fa-solid fa-map-marker-alt mr-1 text-brand-orange"></i> રો રો ફેરી સર્વિસ રોડ, ઘોઘા</span>
+        </div>
+        <div class="flex items-center gap-3">
+            <button onclick="window.print()" class="bg-brand-orange hover:bg-orange-600 text-white font-semibold py-1 px-3 rounded-md text-xs transition duration-200 flex items-center gap-1">
+                <i class="fa-solid fa-print"></i> પ્રિન્ટ / PDF ડાઉનલોડ કરો
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <main class="flex-grow container mx-auto px-2 py-4 md:py-8 max-w-5xl">
+        <!-- Interactive Banner (Printable) -->
+        <div class="print-page bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100">
+            
+            <!-- Header Banner -->
+            <div class="relative bg-gradient-to-r from-brand-navy via-blue-900 to-brand-navy text-white p-6 md:p-8 text-center overflow-hidden">
+                <!-- Decorative Elements -->
+                <div class="absolute top-0 right-0 w-32 h-32 bg-brand-orange opacity-10 rounded-full transform translate-x-10 -translate-y-10"></div>
+                <div class="absolute bottom-0 left-0 w-48 h-48 bg-blue-500 opacity-10 rounded-full transform -translate-x-20 translate-y-20"></div>
+
+                <!-- Award Tag -->
+                <span class="inline-block bg-brand-orange text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-3 shadow-md animate-pulse">
+                    🏆 બેસ્ટ આઈ.ટી.આઈ. એવોર્ડ વિજેતા સંસ્થા
+                </span>
+
+                <h1 class="text-2xl md:text-4xl font-bold mb-2 tracking-wide text-white drop-shadow">
+                    સરકારી ઔદ્યોગિક તાલીમ સંસ્થા (ITI), ઘોઘા
+                </h1>
+                <p class="text-sm md:text-md text-blue-200 font-medium mb-4">
+                    રો રો ફેરી સર્વિસ રોડ, ઘોઘા | ફોન: (0278) 2882410
+                </p>
+
+                <div class="inline-block bg-white text-brand-navy font-extrabold px-6 py-2 rounded-lg text-lg md:text-xl shadow-lg border-2 border-brand-orange">
+                    💥 પ્રવેશ વર્ષ: ૨૦૨૬ – એડમિશન પ્રક્રિયા શરૂ છે! 💥
+                </div>
+                
+                <p class="mt-4 text-xs md:text-sm text-gray-300 italic">
+                    "તાલીમ અને કૌશલ્ય મેળવી દેશના વિકાસમાં ભાગીદાર બનો અને મેળવો ઉત્તમ રોજગારી/સ્વરોજગારીની તકો!"
+                </p>
+            </div>
+
+            <!-- Main Content Grid -->
+            <div class="p-4 md:p-8 space-y-8">
+                
+                <!-- Highlights & Benefits Section -->
+                <div>
+                    <h2 class="text-xl md:text-2xl font-bold text-brand-navy border-b-2 border-brand-orange pb-2 mb-6 flex items-center gap-2">
+                        <i class="fa-solid fa-star text-brand-orange"></i> સંસ્થાની વિશેષતાઓ અને મળવાપાત્ર લાભો
+                    </h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 print-cols-2">
+                        <!-- Card 1 -->
+                        <div class="flex items-start gap-3 p-4 bg-brand-blueLight rounded-xl border border-blue-100">
+                            <span class="text-brand-navy text-2xl mt-1"><i class="fa-solid fa-graduation-cap"></i></span>
+                            <div>
+                                <h3 class="font-bold text-gray-900">વિનામૂલ્યે તાલીમ</h3>
+                                <p class="text-sm text-gray-600">SC / ST / મહિલા અને દિવ્યાંગ તાલીમાર્થીઓ માટે સંપૂર્ણ મફત શિક્ષણ.</p>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="flex items-start gap-3 p-4 bg-brand-blueLight rounded-xl border border-blue-100">
+                            <span class="text-brand-navy text-2xl mt-1"><i class="fa-solid fa-hand-holding-dollar"></i></span>
+                            <div>
+                                <h3 class="font-bold text-gray-900">સ્ટાઇપેન્ડ યોજના</h3>
+                                <p class="text-sm text-gray-600">નિયમ અનુસાર દરેક પાત્રતા ધરાવતા તાલીમાર્થીઓને આર્થિક સહાય.</p>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="flex items-start gap-3 p-4 bg-brand-blueLight rounded-xl border border-blue-100">
+                            <span class="text-brand-navy text-2xl mt-1"><i class="fa-solid fa-bus"></i></span>
+                            <div>
+                                <h3 class="font-bold text-gray-900">મુસાફરી કન્સેશન</h3>
+                                <p class="text-sm text-gray-600">એસ.ટી. બસ અને રેલ્વે પાસની ખાસ નિયમાનુસાર સુવિધા.</p>
+                            </div>
+                        </div>
+                        <!-- Card 4 -->
+                        <div class="flex items-start gap-3 p-4 bg-brand-blueLight rounded-xl border border-blue-100">
+                            <span class="text-brand-navy text-2xl mt-1"><i class="fa-solid fa-gears"></i></span>
+                            <div>
+                                <h3 class="font-bold text-gray-900">પ્રાયોગિક જ્ઞાન</h3>
+                                <p class="text-sm text-gray-600">સઘન પ્રાયોગિક તાલીમ, ઇન્ડસ્ટ્રીયલ વિઝિટ અને ઓન-જોબ ટ્રેનિંગ.</p>
+                            </div>
+                        </div>
+                        <!-- Card 5 -->
+                        <div class="flex items-start gap-3 p-4 bg-brand-blueLight rounded-xl border border-blue-100">
+                            <span class="text-brand-navy text-2xl mt-1"><i class="fa-solid fa-briefcase"></i></span>
+                            <div>
+                                <h3 class="font-bold text-gray-900">પ્લેસમેન્ટ આસિસ્ટન્સ</h3>
+                                <p class="text-sm text-gray-600">મેગા પ્લેસમેન્ટ અને કેમ્પસ ઇન્ટરવ્યુ દ્વારા સીધી નોકરીની સુવિધા.</p>
+                            </div>
+                        </div>
+                        <!-- Card 6 -->
+                        <div class="flex items-start gap-3 p-4 bg-brand-blueLight rounded-xl border border-blue-100">
+                            <span class="text-brand-navy text-2xl mt-1"><i class="fa-solid fa-toolbox"></i></span>
+                            <div>
+                                <h3 class="font-bold text-gray-900">ફ્રી રો-મટીરિયલ્સ</h3>
+                                <p class="text-sm text-gray-600">તાલીમ દરમિયાન પ્રેક્ટિકલ માટેનું જરૂરી મટીરિયલ્સ વિનામૂલ્યે.</p>
+                            </div>
+                        </div>
+                        <!-- Card 7 -->
+                        <div class="flex items-start gap-3 p-4 bg-brand-blueLight rounded-xl border border-blue-100 col-span-1 md:col-span-2 lg:col-span-3">
+                            <span class="text-brand-navy text-2xl mt-1"><i class="fa-solid fa-arrow-up-right-dots"></i></span>
+                            <div>
+                                <h3 class="font-bold text-gray-900">આગળ અભ્યાસની સુવર્ણ તક</h3>
+                                <p class="text-sm text-gray-600">ધોરણ ૧૦/૧૨ સમકક્ષતા (Equivalency) નો લાભ મેળવી સીધા ડિપ્લોમા એન્જિનિયરિંગના બીજા વર્ષમાં પ્રવેશ મેળવો!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tech-Savvy Qualification Checker (Non-Printable in Interactive Form, but data is printable) -->
+                <div class="no-print bg-slate-900 text-white p-6 rounded-2xl shadow-lg border border-slate-800">
+                    <h3 class="text-lg font-bold text-brand-orange mb-3 flex items-center gap-2">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> સ્માર્ટ પાત્રતા તપાસક (Eligibility Checker)
+                    </h3>
+                    <p class="text-xs text-gray-400 mb-4">તમારી લાયકાત પસંદ કરો અને જાણો કયા કોર્સ તમારા માટે શ્રેષ્ઠ છે:</p>
+                    <div class="flex gap-4 mb-4">
+                        <button onclick="filterByQual('all')" id="btn-all" class="flex-1 py-2 px-3 bg-brand-orange text-white text-sm font-semibold rounded-lg transition-all">બધા કોર્સો</button>
+                        <button onclick="filterByQual('10')" id="btn-10" class="flex-1 py-2 px-3 bg-slate-800 text-gray-300 hover:bg-slate-700 text-sm font-semibold rounded-lg transition-all">૧૦ પાસ લાયકાત</button>
+                        <button onclick="filterByQual('8')" id="btn-8" class="flex-1 py-2 px-3 bg-slate-800 text-gray-300 hover:bg-slate-700 text-sm font-semibold rounded-lg transition-all">૮ પાસ લાયકાત</button>
+                    </div>
+                </div>
+
+                <!-- Course List Section -->
+                <div>
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center border-b-2 border-brand-orange pb-2 mb-6 gap-2">
+                        <h2 class="text-xl md:text-2xl font-bold text-brand-navy flex items-center gap-2">
+                            <i class="fa-solid fa-list-check text-brand-orange"></i> સંસ્થા ખાતે ઉપલબ્ધ વિવિધ કોર્સો (Trades)
+                        </h2>
+                        <!-- Live Search (Non-Printable) -->
+                        <div class="no-print relative w-full md:w-64">
+                            <input type="text" id="courseSearch" onkeyup="searchCourse()" placeholder="ટ્રેડ શોધો..." class="w-full text-sm pl-9 pr-4 py-1.5 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-brand-navy">
+                            <span class="absolute left-3 top-2 text-gray-400 text-sm"><i class="fa-solid fa-search"></i></span>
+                        </div>
+                    </div>
+
+                    <div class="overflow-x-auto rounded-xl border border-gray-200">
+                        <table class="w-full text-left border-collapse" id="tradeTable">
+                            <thead>
+                                <tr class="bg-brand-navy text-white text-sm md:text-md">
+                                    <th class="p-3 text-center w-12">ક્રમ</th>
+                                    <th class="p-3">વ્યવસાય (Trade) નું નામ</th>
+                                    <th class="p-3 text-center">મુદત</th>
+                                    <th class="p-3 text-center">જરૂરી લાયકાત</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200">
+                                <tr class="hover:bg-gray-50 transition duration-150 text-sm md:text-base" data-qual="10">
+                                    <td class="p-3 text-center font-semibold text-gray-500">1</td>
+                                    <td class="p-3 font-bold text-brand-navy">⚙️ ફીટર (Fitter)</td>
+                                    <td class="p-3 text-center"><span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">૨ વર્ષ</span></td>
+                                    <td class="p-3 text-center font-medium text-green-700">૧૦ પાસ</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition duration-150 text-sm md:text-base" data-qual="10">
+                                    <td class="p-3 text-center font-semibold text-gray-500">2</td>
+                                    <td class="p-3 font-bold text-brand-navy">⚡ ઇલેક્ટ્રિશિયન (Electrician)</td>
+                                    <td class="p-3 text-center"><span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">૨ વર્ષ</span></td>
+                                    <td class="p-3 text-center font-medium text-green-700">૧૦ પાસ</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition duration-150 text-sm md:text-base" data-qual="10">
+                                    <td class="p-3 text-center font-semibold text-gray-500">3</td>
+                                    <td class="p-3 font-bold text-brand-navy">💻 કોમ્પ્યુટર ઓપરેટર પ્રોગ્રામીંગ આસિસ્ટન્ટ (COPA)</td>
+                                    <td class="p-3 text-center"><span class="bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">૧ વર્ષ</span></td>
+                                    <td class="p-3 text-center font-medium text-green-700">૧૦ પાસ</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition duration-150 text-sm md:text-base" data-qual="8">
+                                    <td class="p-3 text-center font-semibold text-gray-500">4</td>
+                                    <td class="p-3 font-bold text-brand-navy">🔌 વાયરમેન (Wireman)</td>
+                                    <td class="p-3 text-center"><span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">૨ વર્ષ</span></td>
+                                    <td class="p-3 text-center font-medium text-amber-700">૮ પાસ</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition duration-150 text-sm md:text-base" data-qual="8">
+                                    <td class="p-3 text-center font-semibold text-gray-500">5</td>
+                                    <td class="p-3 font-bold text-brand-navy">👨‍🏭 વેલ્ડર (Welder)</td>
+                                    <td class="p-3 text-center"><span class="bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">૧ વર્ષ</span></td>
+                                    <td class="p-3 text-center font-medium text-amber-700">૮ પાસ</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition duration-150 text-sm md:text-base" data-qual="8">
+                                    <td class="p-3 text-center font-semibold text-gray-500">6</td>
+                                    <td class="p-3 font-bold text-brand-navy">🏗️ વેલ્ડર (ફેબ્રિકેશન & ફિટિંગ)</td>
+                                    <td class="p-3 text-center"><span class="bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">૧ વર્ષ</span></td>
+                                    <td class="p-3 text-center font-medium text-amber-700">૮ પાસ</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition duration-150 text-sm md:text-base" data-qual="8">
+                                    <td class="p-3 text-center font-semibold text-gray-500">7</td>
+                                    <td class="p-3 font-bold text-brand-navy">🚰 પ્લમ્બર (Plumber)</td>
+                                    <td class="p-3 text-center"><span class="bg-green-100 text-green-800 text-xs font-semibold px-2.5 py-0.5 rounded-full">૧ વર્ષ</span></td>
+                                    <td class="p-3 text-center font-medium text-amber-700">૮ પાસ</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Process Grid: Admission Steps and Required Documents -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 print-cols-2">
+                    
+                    <!-- Online Admission Roadmap -->
+                    <div class="bg-white p-5 rounded-xl border border-gray-100">
+                        <h3 class="text-lg font-bold text-brand-navy border-b pb-2 mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-clipboard-list text-brand-orange"></i> ઓનલાઈન પ્રવેશ પ્રક્રિયા
+                        </h3>
+                        
+                        <div class="mb-4 p-3 bg-amber-50 border-l-4 border-amber-500 rounded text-sm text-amber-900">
+                            <strong>પોર્ટલ:</strong> <a href="https://itiadmission.gujarat.gov.in" target="_blank" class="underline font-bold text-brand-navy">itiadmission.gujarat.gov.in</a> પર જઈ <strong>'Apply For New Registration'</strong> કરો. (રજીસ્ટ્રેશન ફી: માત્ર ₹ ૫૦/-)
+                        </div>
+
+                        <!-- Vertical Timeline -->
+                        <div class="space-y-4 relative before:absolute before:inset-0 before:left-3.5 before:w-0.5 before:bg-blue-100">
+                            <!-- Step 1 -->
+                            <div class="flex items-start gap-4 relative">
+                                <span class="w-7 h-7 rounded-full bg-brand-navy text-white text-xs font-bold flex items-center justify-center z-10 shrink-0">1</span>
+                                <div>
+                                    <h4 class="font-bold text-sm text-gray-900">ફોર્મ અને ફી</h4>
+                                    <p class="text-xs text-gray-600">ફોર્મ ચોકસાઈપૂર્વક ભરી ₹ ૫૦ ફી ભરી ઓનલાઇન સબમિટ કરવું.</p>
+                                </div>
+                            </div>
+                            <!-- Step 2 -->
+                            <div class="flex items-start gap-4 relative">
+                                <span class="w-7 h-7 rounded-full bg-brand-navy text-white text-xs font-bold flex items-center justify-center z-10 shrink-0">2</span>
+                                <div>
+                                    <h4 class="font-bold text-sm text-gray-900">મેરિટ લિસ્ટ</h4>
+                                    <p class="text-xs text-gray-600">પ્રક્રિયા પૂર્ણ થયા બાદ ઓનલાઈન લોગીન કરી તમારો મેરિટ નંબર જાણી શકાશે.</p>
+                                </div>
+                            </div>
+                            <!-- Step 3 -->
+                            <div class="flex items-start gap-4 relative">
+                                <span class="w-7 h-7 rounded-full bg-brand-navy text-white text-xs font-bold flex items-center justify-center z-10 shrink-0">3</span>
+                                <div>
+                                    <h4 class="font-bold text-sm text-gray-900">મોક રાઉન્ડ (ચોઈસ ફિલિંગ)</h4>
+                                    <p class="text-xs text-gray-600">મનપસંદ ટ્રેડ અને ITI ઘોઘા પ્રથમ પસંદ કરવા ચોઈસ ફિલિંગ કરવાની રહેશે.</p>
+                                </div>
+                            </div>
+                            <!-- Step 4 -->
+                            <div class="flex items-start gap-4 relative">
+                                <span class="w-7 h-7 rounded-full bg-brand-navy text-white text-xs font-bold flex items-center justify-center z-10 shrink-0">4</span>
+                                <div>
+                                    <h4 class="font-bold text-sm text-gray-900">વેરિફિકેશન અને ઓર્ડર</h4>
+                                    <p class="text-xs text-gray-600">પ્રોવિઝનલ એડમિશન મળ્યા બાદ અસલ પ્રમાણપત્રો ચકાસણી કરાવી ફી ભરી એડમિશન ઓર્ડર મેળવવો.</p>
+                                </div>
+                            </div>
+                            <!-- Step 5 -->
+                            <div class="flex items-start gap-4 relative">
+                                <span class="w-7 h-7 rounded-full bg-brand-orange text-white text-xs font-bold flex items-center justify-center z-10 shrink-0">5</span>
+                                <div>
+                                    <h4 class="font-bold text-sm text-gray-900">બાકી બેઠકો માટે રાઉન્ડ</h4>
+                                    <p class="text-xs text-gray-600">ઓનલાઇન પ્રવેશ પ્રક્રિયાના અંતે ખાલી બેઠકો માટે રૂબરૂ મુલાકાત રાઉન્ડ સંસ્થા ખાતે જ યોજાશે.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <p class="mt-4 text-xs text-brand-orange bg-orange-50 p-2 rounded border border-orange-200">
+                            💡 <strong>નોંધ:</strong> ઓનલાઇન ફોર્મ ભરવામાં મદદ માટે સંસ્થા ખાતે ખાસ મફત હેલ્પ ડેસ્ક ઉપલબ્ધ છે.
+                        </p>
+                    </div>
+
+                    <!-- Required Documents Checklist -->
+                    <div class="bg-white p-5 rounded-xl border border-gray-100 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-lg font-bold text-brand-navy border-b pb-2 mb-4 flex items-center gap-2">
+                                <i class="fa-solid fa-folder-open text-brand-orange"></i> જરૂરી ઓરિજિનલ દસ્તાવેજો (Documents)
+                            </h3>
+                            <ul class="space-y-2.5 text-sm">
+                                <li class="flex items-center gap-3">
+                                    <span class="text-green-600 text-lg"><i class="fa-regular fa-circle-check"></i></span>
+                                    <span>ધો. ૮ કે ૧૦ ની છેલ્લે પાસ કરેલ માર્કશીટ <span class="text-red-500 font-bold">*</span></span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <span class="text-green-600 text-lg"><i class="fa-regular fa-circle-check"></i></span>
+                                    <span>શાળા છોડ્યાનું પ્રમાણપત્ર (L.C.)</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <span class="text-green-600 text-lg"><i class="fa-regular fa-circle-check"></i></span>
+                                    <span>આધાર કાર્ડ અને ૩ પાસપોર્ટ સાઇઝ ફોટો <span class="text-red-500 font-bold">*</span></span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <span class="text-green-600 text-lg"><i class="fa-regular fa-circle-check"></i></span>
+                                    <span>જાતિનું પ્રમાણપત્ર (લાગુ પડતું હોય તો)</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <span class="text-green-600 text-lg"><i class="fa-regular fa-circle-check"></i></span>
+                                    <span>આવકનું પ્રમાણપત્ર (મામલતદાર/તલાટી શ્રીનું)</span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <span class="text-green-600 text-lg"><i class="fa-regular fa-circle-check"></i></span>
+                                    <span>બેંક ખાતાની પાસબુક નકલ <span class="text-red-500 font-bold">*</span></span>
+                                </li>
+                                <li class="flex items-center gap-3">
+                                    <span class="text-green-600 text-lg"><i class="fa-regular fa-circle-check"></i></span>
+                                    <span>ઇમેઇલ આઈડી અને ચાલુ મોબાઈલ નંબર <span class="text-red-500 font-bold">*</span></span>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between">
+                            <div class="text-left">
+                                <p class="text-xs text-gray-500 uppercase">નજીકનો સંપર્ક કરો:</p>
+                                <a href="tel:02782882410" class="text-lg font-bold text-brand-navy hover:text-brand-orange transition duration-200">
+                                    📞 (0278) 2882410
+                                </a>
+                            </div>
+                            <!-- Smart Placeholder for QR (Printable) -->
+                            <div class="text-center p-1 bg-white border border-gray-200 rounded">
+                                <div class="w-16 h-16 bg-gray-200 flex items-center justify-center text-[10px] text-gray-600 font-bold text-center border-2 border-dashed border-gray-300">
+                                    QR Code Placeholder
+                                </div>
+                                <span class="text-[9px] text-gray-500 block mt-1">સ્કેન કરો</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+            
+            <!-- Footer Block -->
+            <div class="bg-gray-100 p-4 text-center border-t border-gray-200">
+                <p class="text-xs text-gray-600">
+                    © ૨૦૨૬ સરકારી ઔદ્યોગિક તાલીમ સંસ્થા (ITI), ઘોઘા. સર્વ હક સુરક્ષિત.
+                </p>
+                <p class="text-[10px] text-gray-400 mt-1">
+                    તમારો પ્રવેશ સુનિશ્ચિત કરવા આજે જ સંસ્થાની રૂબરૂ મુલાકાત લો અથવા ફોન પર સંપર્ક કરો.
+                </p>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer for App -->
+    <footer class="no-print bg-slate-900 text-gray-400 text-center py-4 text-xs border-t border-slate-800">
+        <p>સરકારી ITI ઘોઘા - સ્માર્ટ એડમિશન પ્રમોટર પોર્ટલ ૨૦૨૬</p>
+    </footer>
+
+    <!-- Vanilla Javascript Logic for Live Search & Eligibility Checker -->
+    <script>
+        // Live Trade Search Functionality
+        function searchCourse() {
+            const input = document.getElementById("courseSearch");
+            const filter = input.value.toLowerCase();
+            const table = document.getElementById("tradeTable");
+            const trs = table.getElementsByTagName("tr");
+
+            for (let i = 1; i < trs.length; i++) {
+                const tdName = trs[i].getElementsByTagName("td")[1];
+                if (tdName) {
+                    const txtValue = tdName.textContent || tdName.innerText;
+                    if (txtValue.toLowerCase().indexOf(filter) > -1) {
+                        trs[i].style.display = "";
+                    } else {
+                        trs[i].style.display = "none";
+                    }
+                }
+            }
+        }
+
+        // Live Eligibility Checker Tab Styling & Filtering Logic
+        function filterByQual(qual) {
+            const table = document.getElementById("tradeTable");
+            const trs = table.getElementsByTagName("tr");
+
+            // Update Tab button active state styling
+            const btnAll = document.getElementById("btn-all");
+            const btn10 = document.getElementById("btn-10");
+            const btn8 = document.getElementById("btn-8");
+
+            // Reset buttons to dark state
+            [btnAll, btn10, btn8].forEach(btn => {
+                btn.className = "flex-1 py-2 px-3 bg-slate-800 text-gray-300 hover:bg-slate-700 text-sm font-semibold rounded-lg transition-all";
+            });
+
+            // Set active button style
+            if (qual === 'all') {
+                btnAll.className = "flex-1 py-2 px-3 bg-brand-orange text-white text-sm font-semibold rounded-lg transition-all shadow-md";
+            } else if (qual === '10') {
+                btn10.className = "flex-1 py-2 px-3 bg-brand-orange text-white text-sm font-semibold rounded-lg transition-all shadow-md";
+            } else if (qual === '8') {
+                btn8.className = "flex-1 py-2 px-3 bg-brand-orange text-white text-sm font-semibold rounded-lg transition-all shadow-md";
+            }
+
+            // Perform rows filtering logic
+            for (let i = 1; i < trs.length; i++) {
+                const rowQual = trs[i].getAttribute("data-qual");
+                if (qual === 'all') {
+                    trs[i].style.display = "";
+                } else if (qual === '10' && rowQual === '10') {
+                    trs[i].style.display = "";
+                } else if (qual === '8' && rowQual === '8') {
+                    trs[i].style.display = "";
+                } else {
+                    trs[i].style.display = "none";
+                }
+            }
+        }
+    </script>
+</body>
+</html>
